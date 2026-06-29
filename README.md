@@ -6,7 +6,7 @@ Project ini merupakan implementasi model **SARIMA (Seasonal Autoregressive Integ
 
 ## Dataset
 
-- **Sumber**: Retail Sales of Electricity (data vertikal)
+- **Sumber**: Retail Sales of Electricity From IEA, `https://www.eia.gov/electricity/data/browser/`
 - **File**: `Retail_sales_of_electricity_vertical.xlsx`
 - **Periode**: Januari 2001 – April 2026
 - **Total Observasi**: 304 data bulanan
@@ -36,7 +36,7 @@ Project ini merupakan implementasi model **SARIMA (Seasonal Autoregressive Integ
 
 ```
 PRW/
-├── PRW_SARIMA_Electricity - Copy (revisi(2)).ipynb   # Notebook utama
+├── PRW_SARIMA_Electricity.ipynb   # Notebook utama
 ├── Retail_sales_of_electricity_vertical.xlsx          # Dataset
 ├── FINAL PROJECT PRW - Model SARIMA.pdf               # Laporan final
 ├── README.md                                          # Dokumentasi
@@ -52,7 +52,7 @@ PRW/
 
 2. Buka notebook:
    ```bash
-   jupyter notebook "PRW_SARIMA_Electricity - Copy (revisi(2)).ipynb"
+   jupyter notebook "PRW_SARIMA_Electricity.ipynb"
    ```
 
 3. Jalankan semua cell secara berurutan.
@@ -63,8 +63,10 @@ Model SARIMA berhasil memodelkan pola musiman tahunan pada data penjualan listri
 
 ## Penulis
 
-**Elder Galih**
+**Arfianti Fadilah Putri 	()**
+**Tresnaldi Galih Pratama 	()** 
+**Reihan Maulana Alhaidar 	()**
 
 ## Lisensi
 
-Project ini dibuat untuk keperluan akademik (Tugas Akhir PRW).
+Project ini dibuat untuk keperluan akademik (Tugas Akhir Mata Kuliah Pemodelan Runtun Waktu, Program Studi Teknolofi Sains Data, Universitas Airlangga).
