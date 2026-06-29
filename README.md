@@ -6,8 +6,8 @@ Project ini merupakan implementasi model **SARIMA (Seasonal Autoregressive Integ
 
 ## Dataset
 
-- **Sumber**: Retail Sales of Electricity From IEA, `https://www.eia.gov/electricity/data/browser/`
-- **File**: `Retail_sales_of_electricity_vertical.xlsx`
+- **Sumber**: [Retail Sales of Electricity — U.S. Energy Information Administration (EIA)](https://www.eia.gov/electricity/data/browser/)
+- **File**: `Retail_Sales_of_Electricity_EIA_Gov.xlsx`
 - **Periode**: Januari 2001 – April 2026
 - **Total Observasi**: 304 data bulanan
 - **Satuan**: kWh (Kilowatt-hour)
@@ -36,11 +36,11 @@ Project ini merupakan implementasi model **SARIMA (Seasonal Autoregressive Integ
 
 ```
 PRW/
-├── PRW_SARIMA_Electricity.ipynb   # Notebook utama
-├── Retail_sales_of_electricity_vertical.xlsx          # Dataset
-├── FINAL PROJECT PRW - Model SARIMA.pdf               # Laporan final
-├── README.md                                          # Dokumentasi
-└── .gitignore                                         # Git ignore rules
+├── Forecast_SARIMA_Electricity_Time_Series_Modelling.ipynb  # Notebook utama
+├── Retail_Sales_of_Electricity_EIA_Gov.xlsx                 # Dataset (sumber: EIA.gov)
+├── FINAL PROJECT PRW - Model SARIMA.pdf                     # Laporan final
+├── README.md                                                # Dokumentasi
+└── .gitignore                                               # Git ignore rules
 ```
 
 ## Cara Penggunaan
@@ -52,7 +52,7 @@ PRW/
 
 2. Buka notebook:
    ```bash
-   jupyter notebook "PRW_SARIMA_Electricity.ipynb"
+   jupyter notebook "Forecast_SARIMA_Electricity_Time_Series_Modelling.ipynb"
    ```
 
 3. Jalankan semua cell secara berurutan.
