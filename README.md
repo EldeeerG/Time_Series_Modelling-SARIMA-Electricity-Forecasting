@@ -71,4 +71,4 @@ Model SARIMA berhasil memodelkan pola musiman tahunan pada data penjualan listri
 
 ## Lisensi
 
-Project ini dibuat untuk keperluan akademik (Tugas Akhir Mata Kuliah Pemodelan Runtun Waktu, Program Studi Teknolofi Sains Data, Universitas Airlangga).
+Project ini dibuat untuk keperluan akademik (Tugas Akhir Mata Kuliah Pemodelan Runtun Waktu, Program Studi Teknolodi Sains Data, Universitas Airlangga).
