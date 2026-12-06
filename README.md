@@ -63,12 +63,12 @@ Model SARIMA berhasil memodelkan pola musiman tahunan pada data penjualan listri
 
 ## Penulis
 
-**Arfianti Fadilah Putri 	()**
+**Arfianti Fadilah Putri**
 
-**Tresnaldi Galih Pratama 	()** 
+**Tresnaldi Galih Pratama** 
 
-**Reihan Maulana Alhaidar 	()**
+**Reihan Maulana Alhaidar**
 
 ## Lisensi
 
-Project ini dibuat untuk keperluan akademik (Tugas Akhir Mata Kuliah Pemodelan Runtun Waktu, Program Studi Teknolodi Sains Data, Universitas Airlangga).
+Project ini dibuat untuk keperluan akademik (Tugas Akhir Mata Kuliah Pemodelan Runtun Waktu, Program Studi Teknologi Sains Data, Universitas Airlangga).
